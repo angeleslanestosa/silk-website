@@ -1,0 +1,63 @@
+/* =============================================
+   SILK · TOKENS
+   Design tokens (colors, fonts, spacing).
+   Edit here to change the whole site.
+   ============================================= */
+:root {
+  /* Colors */
+  --color-cobalt: #1E3FA8;
+  --color-cobalt-deep: #162E7B;
+  --color-bone: #FAF7F2;
+  --color-ink: #0A0A0A;
+  --color-cream: #E8DFD3;
+  --color-line: rgba(10,10,10,.12);
+
+  /* Fonts */
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Radii */
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 32px;
+  --radius-pill: 100px;
+
+  /* Max widths */
+  --wrap-max: 1280px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--color-bone);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+
+.wrap {
+  max-width: var(--wrap-max);
+  margin: 0 auto;
+  padding: 0 48px;
+}
+@media (max-width: 720px) { .wrap { padding: 0 24px; } }
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+.mono {
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+}

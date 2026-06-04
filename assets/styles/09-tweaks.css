@@ -1,0 +1,52 @@
+/* =============================================
+   SILK · TWEAKS PANEL
+   Floating panel shown when edit mode is active.
+   ============================================= */
+.tweaks {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+  z-index: 100;
+  width: 280px;
+  font-family: var(--font-body);
+  display: none;
+}
+.tweaks.on { display: block; }
+.tweaks h5 {
+  margin: 0 0 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+.tweaks .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.tweaks input[type="color"] {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-line);
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+.tweaks select {
+  font-family: var(--font-body);
+  font-size: 13px;
+  padding: 4px 8px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: #fff;
+}

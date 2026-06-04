@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Silk — Coffee, properly.</title>
+
+<!-- ============================================
+     FONTS · Google Fonts
+     ============================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- ============================================
+     STYLES · loaded in order (tokens first)
+     To edit a section, open its CSS file.
+     ============================================ -->
+<link rel="stylesheet" href="assets/styles/01-tokens.css" />
+<link rel="stylesheet" href="assets/styles/02-nav.css" />
+<link rel="stylesheet" href="assets/styles/03-hero.css" />
+<link rel="stylesheet" href="assets/styles/04-ticker.css" />
+<link rel="stylesheet" href="assets/styles/05-story.css" />
+<link rel="stylesheet" href="assets/styles/06-shop.css" />
+<link rel="stylesheet" href="assets/styles/07-featured.css" />
+<link rel="stylesheet" href="assets/styles/08-footer.css" />
+<link rel="stylesheet" href="assets/styles/09-tweaks.css" />
+</head>
+<body>
+
+<div id="root"></div>
+
+<!-- ============================================
+     TWEAK DEFAULTS · persisted by the host
+     ============================================ -->
+<script>
+window.SILK_TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "cobalt": "#2a48ac",
+  "cream": "#E8DFD3",
+  "bone": "#FAF7F2",
+  "headline": "Coffee, properly."
+}/*EDITMODE-END*/;
+</script>
+
+<!-- Product catalog — edit in assets/js/data.js -->
+<script src="assets/js/data.js"></script>
+
+<!-- React + Babel -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<!-- Page components — edit in assets/js/components.jsx -->
+<script type="text/babel" data-presets="react" src="assets/js/components.jsx"></script>
+
+</body>
+</html>
